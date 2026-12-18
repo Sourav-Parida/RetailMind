@@ -1,0 +1,28 @@
+{
+  "name": "d2_decision_tree",
+  "data_id": "5cca558852410237c05bbfa860e11037a4fccb88e8d18d9ea5fae7a1a389cf8d",
+  "train_date": "2026-12-05T08:53:25.125618+00:00",
+  "metrics": {
+    "cv_recall": 0.48762585411787424,
+    "accuracy": 0.7281760113555713,
+    "precision": 0.4878048780487805,
+    "recall": 0.48128342245989303,
+    "f1": 0.4845222072678331,
+    "roc_auc": 0.6495698674726806
+  },
+  "params": {
+    "ccp_alpha": 0.0,
+    "class_weight": "balanced",
+    "criterion": "gini",
+    "max_depth": null,
+    "max_features": null,
+    "max_leaf_nodes": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 1,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "random_state": 42,
+    "splitter": "best"
+  }
+}

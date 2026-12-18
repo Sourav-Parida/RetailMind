@@ -1,0 +1,30 @@
+{
+  "name": "d3_tuned_svm",
+  "data_id": "5cca558852410237c05bbfa860e11037a4fccb88e8d18d9ea5fae7a1a389cf8d",
+  "train_date": "2026-12-05T08:54:44.113933+00:00",
+  "metrics": {
+    "cv_recall": 0.817383092825544,
+    "accuracy": 0.7239176721078779,
+    "precision": 0.4878444084278768,
+    "recall": 0.8048128342245989,
+    "f1": 0.6074672048435923,
+    "roc_auc": 0.8329652018910332
+  },
+  "params": {
+    "C": 0.5,
+    "break_ties": false,
+    "cache_size": 200,
+    "class_weight": "balanced",
+    "coef0": 0.0,
+    "decision_function_shape": "ovr",
+    "degree": 3,
+    "gamma": "auto",
+    "kernel": "rbf",
+    "max_iter": -1,
+    "probability": true,
+    "random_state": 42,
+    "shrinking": true,
+    "tol": 0.001,
+    "verbose": false
+  }
+}

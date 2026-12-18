@@ -1,0 +1,13 @@
+{
+  "default": "d3_tuned_svm",
+  "artifact": "d3_tuned_svm/d3_tuned_svm.joblib",
+  "metric": "cv_recall",
+  "score": 0.817383092825544,
+  "test_metrics": {
+    "accuracy": 0.7239176721078779,
+    "precision": 0.4878444084278768,
+    "recall": 0.8048128342245989,
+    "f1": 0.6074672048435923,
+    "roc_auc": 0.8329652018910332
+  }
+}

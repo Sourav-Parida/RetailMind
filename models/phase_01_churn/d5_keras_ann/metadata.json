@@ -1,0 +1,24 @@
+{
+  "name": "d5_keras_ann",
+  "data_id": "5cca558852410237c05bbfa860e11037a4fccb88e8d18d9ea5fae7a1a389cf8d",
+  "train_date": "2026-12-05T08:55:21.193025+00:00",
+  "metrics": {
+    "cv_recall": 0.5725775513543822,
+    "accuracy": 0.7998580553584103,
+    "precision": 0.6513157894736842,
+    "recall": 0.5294117647058824,
+    "f1": 0.584070796460177,
+    "roc_auc": 0.8410602185538247
+  },
+  "params": {
+    "hidden_units": [
+      32,
+      16
+    ],
+    "optimizer": "adam",
+    "epochs": 17,
+    "max_epochs": 100,
+    "batch_size": 32,
+    "patience": 8
+  }
+}

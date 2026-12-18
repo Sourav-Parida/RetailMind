@@ -1,0 +1,12 @@
+altair==5.5.0
+joblib==1.4.2
+matplotlib==3.10.0
+numpy==2.1.3
+pandas==2.2.3
+scikit-learn==1.6.1
+scipy==1.15.3
+streamlit==1.45.1
+
+# Phase 2 - Product Vision
+Pillow>=10
+tensorflow==2.20.0

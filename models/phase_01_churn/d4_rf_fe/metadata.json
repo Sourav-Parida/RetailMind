@@ -1,0 +1,35 @@
+{
+  "name": "d4_rf_fe",
+  "data_id": "2231acf9ff01236146336ae548ae270e",
+  "train_date": "2026-12-05T08:02:21.227270+00:00",
+  "metrics": {
+    "accuracy": 0.7735982966643009,
+    "precision": 0.5669099756690997,
+    "recall": 0.6229946524064172,
+    "f1": 0.5936305732484076,
+    "roc_auc": 0.8257149500116253,
+    "cv_recall": 0.6254289033220389
+  },
+  "params": {
+    "bootstrap": true,
+    "ccp_alpha": 0.0,
+    "class_weight": "balanced",
+    "criterion": "gini",
+    "max_depth": null,
+    "max_features": "sqrt",
+    "max_leaf_nodes": null,
+    "max_samples": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 2,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "n_estimators": 300,
+    "n_jobs": -1,
+    "oob_score": false,
+    "random_state": 42,
+    "verbose": 0,
+    "warm_start": false,
+    "select_k": 30
+  }
+}

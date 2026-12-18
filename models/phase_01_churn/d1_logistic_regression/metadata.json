@@ -1,0 +1,30 @@
+{
+  "name": "d1_logistic_regression",
+  "data_id": "5cca558852410237c05bbfa860e11037a4fccb88e8d18d9ea5fae7a1a389cf8d",
+  "train_date": "2026-12-05T10:10:06.553939+00:00",
+  "metrics": {
+    "cv_recall": 0.8013335908765322,
+    "accuracy": 0.7381121362668559,
+    "precision": 0.504302925989673,
+    "recall": 0.7834224598930482,
+    "f1": 0.6136125654450262,
+    "roc_auc": 0.8412978893797307
+  },
+  "params": {
+    "C": 1.0,
+    "class_weight": "balanced",
+    "dual": false,
+    "fit_intercept": true,
+    "intercept_scaling": 1,
+    "l1_ratio": null,
+    "max_iter": 1500,
+    "multi_class": "deprecated",
+    "n_jobs": null,
+    "penalty": "l2",
+    "random_state": 42,
+    "solver": "lbfgs",
+    "tol": 0.0001,
+    "verbose": 0,
+    "warm_start": false
+  }
+}

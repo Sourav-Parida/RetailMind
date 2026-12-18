@@ -1,0 +1,30 @@
+{
+  "name": "d1_logreg",
+  "data_id": "2231acf9ff01236146336ae548ae270e",
+  "train_date": "2026-12-05T08:31:06.176734+00:00",
+  "metrics": {
+    "cv_recall": 0.8013335908765322,
+    "accuracy": 0.7381121362668559,
+    "precision": 0.504302925989673,
+    "recall": 0.7834224598930482,
+    "f1": 0.6136125654450262,
+    "roc_auc": 0.8412978893797307
+  },
+  "params": {
+    "C": 1.0,
+    "class_weight": "balanced",
+    "dual": false,
+    "fit_intercept": true,
+    "intercept_scaling": 1,
+    "l1_ratio": null,
+    "max_iter": 1500,
+    "multi_class": "deprecated",
+    "n_jobs": null,
+    "penalty": "l2",
+    "random_state": 42,
+    "solver": "lbfgs",
+    "tol": 0.0001,
+    "verbose": 0,
+    "warm_start": false
+  }
+}
