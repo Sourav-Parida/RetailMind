@@ -1,0 +1,141 @@
+{
+  "name": "d7_resnet50_catalog",
+  "dataset": "fashion_product_master_category",
+  "data_id": "0b64ad2008f7696f577c1cea9172d96cf33b784fe43a3e3dfb67900778b389af",
+  "train_date": "2026-12-05T16:10:21.468816+00:00",
+  "tensorflow_version": "2.18.0",
+  "keras_version": "3.7.0",
+  "image_size": [
+    128,
+    128
+  ],
+  "class_names": [
+    "Accessories",
+    "Apparel",
+    "Footwear",
+    "Free Items",
+    "Personal Care",
+    "Sporting Goods"
+  ],
+  "metrics": {
+    "accuracy": 0.9518451845184518,
+    "loss": 0.14175676100552465
+  },
+  "test_count": 6666,
+  "confusion_matrix": [
+    [
+      1393,
+      43,
+      25,
+      125,
+      105,
+      2
+    ],
+    [
+      2,
+      3203,
+      0,
+      3,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      1381,
+      0,
+      0,
+      0
+    ],
+    [
+      7,
+      1,
+      0,
+      7,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      360,
+      0
+    ],
+    [
+      2,
+      1,
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "per_class": {
+    "Accessories": {
+      "precision": 0.9907539118065434,
+      "recall": 0.8227997637330183,
+      "f1-score": 0.898999677315263,
+      "support": 1693.0
+    },
+    "Apparel": {
+      "precision": 0.9858417974761465,
+      "recall": 0.9981302586475538,
+      "f1-score": 0.9919479715082069,
+      "support": 3209.0
+    },
+    "Footwear": {
+      "precision": 0.9822190611664295,
+      "recall": 0.9985538684020245,
+      "f1-score": 0.9903191107923988,
+      "support": 1383.0
+    },
+    "Free Items": {
+      "precision": 0.05185185185185185,
+      "recall": 0.4375,
+      "f1-score": 0.09271523178807947,
+      "support": 16.0
+    },
+    "Personal Care": {
+      "precision": 0.7708779443254818,
+      "recall": 0.997229916897507,
+      "f1-score": 0.8695652173913043,
+      "support": 361.0
+    },
+    "Sporting Goods": {
+      "precision": 0.3333333333333333,
+      "recall": 0.25,
+      "f1-score": 0.2857142857142857,
+      "support": 4.0
+    },
+    "accuracy": 0.9518451845184518,
+    "macro avg": {
+      "precision": 0.6858129833266311,
+      "recall": 0.7507023012800174,
+      "f1-score": 0.688210249084923,
+      "support": 6666.0
+    },
+    "weighted avg": {
+      "precision": 0.9720629407811381,
+      "recall": 0.9518451845184518,
+      "f1-score": 0.9587936046834971,
+      "support": 6666.0
+    }
+  },
+  "params": {
+    "seed": 42,
+    "optimizer": "Adam",
+    "batch_size": 32,
+    "epochs": 8,
+    "max_epochs": 8,
+    "patience": 2,
+    "head_epochs": 5,
+    "fine_tune_epochs": 3,
+    "max_head_epochs": 5,
+    "max_fine_tune_epochs": 3,
+    "head_learning_rate": 0.001,
+    "fine_tune_learning_rate": 1e-05,
+    "backbone_weights": "imagenet"
+  }
+}

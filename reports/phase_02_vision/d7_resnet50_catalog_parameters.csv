@@ -1,0 +1,14 @@
+parameter,value
+seed,42
+optimizer,Adam
+batch_size,32
+epochs,8
+max_epochs,8
+patience,2
+head_epochs,5
+fine_tune_epochs,3
+max_head_epochs,5
+max_fine_tune_epochs,3
+head_learning_rate,0.001
+fine_tune_learning_rate,1e-05
+backbone_weights,imagenet

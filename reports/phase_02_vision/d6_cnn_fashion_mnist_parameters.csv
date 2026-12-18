@@ -1,0 +1,8 @@
+parameter,value
+seed,42
+optimizer,Adam
+batch_size,128
+epochs,10
+max_epochs,10
+patience,2
+learning_rate,0.001
