@@ -2,15 +2,13 @@
 
 from pathlib import Path
 
-PROJECT_ROOT = Path(__file__).resolve().parents[2]
-PHASE_DIR = "phase_01_churn"
-
-DATA_DIR = PROJECT_ROOT / "data" / PHASE_DIR
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+DATA_DIR = PROJECT_ROOT / "data"
 RAW_DIR = DATA_DIR / "raw"
 PROCESSED_DIR = DATA_DIR / "processed"
 PREDICTION_CSV = DATA_DIR / "prediction.csv"
-MODEL_DIR = PROJECT_ROOT / "models" / PHASE_DIR
-REPORT_DIR = PROJECT_ROOT / "reports" / PHASE_DIR
+MODEL_DIR = PROJECT_ROOT / "models"
+REPORT_DIR = PROJECT_ROOT / "reports"
 PREPROCESSOR_PATH = MODEL_DIR / "preprocessor.joblib"
 BEST_MODEL_FILENAME = "best_model.json"
 TARGET_COLUMN = "Churn"

@@ -12,9 +12,3 @@ venv/
 .DS_Store
 Thumbs.db
 *.log
-/data/phase_02_vision/raw/
-/data/phase_02_vision/generated/
-/models/phase_02_vision/**/*.keras
-/models/phase_02_vision/**/*.h5
-/models/phase_02_vision/quick/
-/reports/phase_02_vision/quick/

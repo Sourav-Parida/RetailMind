@@ -1,4 +1,0 @@
-model,dataset,accuracy,loss,original_report
-d6_cnn_fashion_mnist,fashion_mnist,0.914200,0.238304,day6_fashion_mnist_metrics.csv
-d6_cnn_catalog,fashion_product_master_category,0.668767,1.067570,day6_master_category_metrics.csv
-d7_resnet50_catalog,fashion_product_master_category,0.929343,0.199190,day7_transfer_learning_comparison.csv

@@ -1,2 +1,0 @@
-dataset,data_id,accuracy,loss,test_count
-fashion_mnist,,0.9184,0.22296747726161875,10000

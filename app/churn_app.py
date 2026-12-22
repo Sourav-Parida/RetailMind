@@ -6,10 +6,10 @@ import altair as alt
 import pandas as pd
 import streamlit as st
 
-from src.churn.config import MODEL_DIR, PREDICTION_CSV
-from src.churn.data import load_customer_csv
-from src.churn.model_codes import saved_metadata
-from src.churn.predict import best_model_name, predict, predict_batch
+from src.config import MODEL_DIR, PREDICTION_CSV
+from src.data import load_customer_csv
+from src.model_codes import saved_metadata
+from src.predict import best_model_name, predict, predict_batch
 
 YES_NO = ("No", "Yes")
 INTERNET_FEATURES = (
